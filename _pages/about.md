@@ -40,7 +40,7 @@ Beyond research, I actively contribute to the robotics community as a reviewer f
         <div style="font-size: 0.9em; margin-top: 10px;">
             <div style="font-weight: bold;">Nvidia</div>
             <div>Research Scientist Intern</div>
-            <div>Jun.26 - </div>
+            <div>Jun.26 - Present</div>
         </div>
     </div>
     <div class="col-sm-3 text-center mb-3">
