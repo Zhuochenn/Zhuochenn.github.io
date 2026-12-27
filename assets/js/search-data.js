@@ -454,6 +454,9 @@ ninja.data = [{
           section: "News",},{id: "news-cabletac-is-accepted-to-corl-2026-simbench2real-workshop-and-physwm-workshop",
           title: 'CableTac is accepted to CoRL 2026 SimBench2Real workshop and Physwm workshop!',
           description: "",
+          section: "News",},{id: "news-congrats-to-shan-and-our-robot-perception-lab-rpl-move-to-department-of-computer-science-university-of-oxford",
+          title: 'Congrats to Shan, and our Robot Perception Lab (RPL) move to Department of...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
