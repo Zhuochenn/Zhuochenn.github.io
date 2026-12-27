@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congrats to Shan, and our Robot Perception Lab (RPL) move to Department of Computer Science, University of Oxford !
+Congrats to Shan, and our [Robot Perception Lab (RPL)](https://www.kellogg.ox.ac.uk/people/dr-shan-luo/) move to Department of Computer Science, University of Oxford !
